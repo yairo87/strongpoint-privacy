@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Strongpoint</title>
+<meta name="description" content="What Strongpoint keeps on your phone, what its play statistics, crash reports and consent form send, and how to limit it.">
+<style>
+  /* No webfont and no images: a page about what leaves your phone should not
+     fetch anything from a third party to show itself. Colours are the game's
+     Tabletop palette: the four heights of ground, the outline ink, the cream of
+     the menus and Kestrian blue. */
+  :root {
+    --cream: #fff7e6;
+    --ink: #1e2316;
+    --ink-soft: #57604a;
+    --white: #ffffff;
+    --blue: #2d63b8;
+    --blue-deep: #1f4c94;
+    --edge: rgba(30, 35, 22, 0.16);
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--cream); }
+  body {
+    margin: 0;
+    padding: 0 20px 80px;
+    background: var(--cream);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  header { padding: 56px 0 8px; border-bottom: 3px solid var(--ink); margin-bottom: 34px; }
+  /* The stepped hills: one step for each height, 0 to 3. */
+  .steps { display: flex; align-items: flex-end; gap: 6px; margin-bottom: 18px; }
+  .steps span {
+    width: 30px; border-radius: 6px 6px 3px 3px; background: currentColor;
+    border: 3px solid var(--ink); box-shadow: 0 3px 0 var(--ink);
+  }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 6px; font-weight: 900; letter-spacing: -0.01em; }
+  .updated { color: var(--ink-soft); font-size: 14px; margin: 0 0 26px; }
+  h2 {
+    font-size: 13px; text-transform: uppercase; letter-spacing: 0.09em;
+    color: var(--blue-deep); margin: 44px 0 12px; font-weight: 800;
+  }
+  p { margin: 0 0 15px; }
+  ul { margin: 0 0 15px; padding-left: 22px; }
+  li { margin-bottom: 7px; }
+  a { color: var(--blue-deep); }
+  strong { font-weight: 800; }
+  .lede {
+    background: var(--white); border: 3px solid var(--ink); border-radius: 16px;
+    box-shadow: 0 5px 0 var(--ink); padding: 20px 22px; margin: 0 0 8px;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0 0 15px; font-size: 15px; }
+  th, td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--edge); vertical-align: top; }
+  th { color: var(--ink-soft); font-weight: 700; width: 34%; }
+  footer { margin-top: 54px; padding-top: 20px; border-top: 3px solid var(--ink); color: var(--ink-soft); font-size: 14px; }
+  @media (max-width: 520px) {
+    h1 { font-size: 26px; }
+    th, td { display: block; width: auto; border-bottom: none; padding: 3px 0; }
+    td { padding-bottom: 14px; border-bottom: 1px solid var(--edge); }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <div class="steps" aria-hidden="true">
+    <span style="color:#d6eaaa;height:12px"></span><span style="color:#a3cb70;height:19px"></span><span style="color:#6f9a47;height:26px"></span><span style="color:#5a5044;height:33px"></span>
+  </div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Strongpoint · Last updated 28 December 2026</p>
+</header>
+
+<div class="lede">
+  <p>Strongpoint has no account and no sign-in. Your progress is kept on your
+  phone, and in your phone's own Google backup if you use one. The game shows
+  no ads and sells nothing yet. Google's Firebase tells us how the game is
+  played and when it crashes, and in Europe a consent form from Google asks
+  what you allow. They collect some information from your phone. This page
+  says what, and how to limit it.</p>
+</div>
+
+<h2>What the game stores, and where</h2>
+<p>The game keeps your save in its own folder on your phone, with a copy of the
+save before it in case the newest cannot be read. If one ever cannot be read, it
+is kept there too, set aside. The save holds:</p>
+<ul>
+  <li>your campaign: the missions you have won, with the stars and the most
+  morale left in each, and how many times you have started each mission</li>
+  <li>your command points, your Armory ranks, the doctrine you own and which of
+  it is new, for the next mission's banner, and the day you last used the free
+  doctrine reset</li>
+  <li>your Daily Orders: the day they were dealt for, the three orders and how
+  far each has got, whether you have swapped one, and the days this week you
+  finished them</li>
+  <li>the camo patterns you have earned and the one your emplacements wear, and
+  the call-ins you last picked in a briefing</li>
+  <li>how far you are through the tutorials</li>
+  <li>your settings: reduce effects, sound, volume and vibration</li>
+  <li>a clock that keeps Daily Orders and the daily reset fair when the phone's
+  own clock is changed: from the last time the game saved, the phone's date and
+  time, how long it had been on, the game's own reading of the time, and how
+  many times the phone had been started</li>
+</ul>
+<p>Google's libraries in the game keep a little of their own there too: the
+random IDs described below, your answer to the consent form, the numbers Remote
+Config last sent, and records waiting to be sent.</p>
+<p>All of it is removed from your phone when you delete the game. If your phone
+backs up apps to your Google account, Android may include the save in that
+backup, and with it your answer to the consent form and what Google's libraries
+keep, their random IDs among it. Android may copy all of this to a new phone
+when you move to one. Deleting the game does not delete the backup: if you
+install it again, Android may bring these back. You can delete the backup from
+your Google account. Google keeps it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>What leaves your phone</h2>
+<p>This is what the game, and Google's libraries inside it, send. We run no
+server of our own that receives anything from the game.</p>
+
+<p><strong>How the game is played.</strong> Google Analytics for Firebase counts
+how the game is used, so we can see which missions are too hard or too easy and
+which parts players skip. It records when, and from which advert or link, the
+game is installed, when it is opened, updated and removed, when it crashes, when
+its data is cleared, when Android is updated, how long you play, and what
+happens in the game:</p>
+<ul>
+  <li>your missions: each start and end, the mission and which attempt it is,
+  whether you won, the stars, the morale left, the waves played, the command
+  points it paid and how long it took</li>
+  <li>in battle: each emplacement built, with the height of its spot, each tier
+  bought, with its path, each emplacement sold, each call-in fired, whether you
+  built or upgraded while a wave was on, and the end of each wave, with the
+  morale left</li>
+  <li>between missions: command points earned and spent, Armory ranks and
+  doctrine bought, the free doctrine reset, Daily Orders finished and the camo
+  they earned, and the tutorial steps done</li>
+</ul>
+<p>Two facts go with these records: which build of the game sent them, a test
+build or the store's, and which test group you are in when we compare two
+versions of the game's numbers. Analytics also sends a random ID made when the
+game is installed, an ID that Android gives to one developer's apps on your
+phone (the app set ID), your phone's advertising ID unless you have deleted it
+or consent mode holds it back (see below), device details such as its model,
+Android version, language and screen size, the game's version, and your IP
+address, from which a rough location, such as your country or city, is worked
+out. We use these records only to improve the game. They are not sent to
+Google for advertising or to personalise ads, wherever you are.</p>
+
+<p><strong>Crash reports.</strong> When the game crashes, or something in it
+fails, such as a save that cannot be written or a sound that will not load,
+Firebase Crashlytics sends a report: what went wrong and where in the game's
+code, the play records from just before it, the game's version, device details
+such as its model, Android version, free memory and storage, and a random ID
+made when the game is installed. When a save cannot be read, the report can
+include a short piece of it. Each time you open the game it also notes the
+phone's model, its Android version and its type of network connection, so we
+can tell how many sessions ran without a crash.</p>
+
+<p><strong>The game's numbers.</strong> When it starts, the game asks Firebase
+Remote Config whether we have changed any of its numbers, such as what a
+mission pays or what an upgrade costs, at most once an hour. The request carries
+a random installation ID, the game's version, your phone's Android version,
+language, country and time zone, when the game was first opened, and the two
+facts that go with the play records.</p>
+
+<p>Firebase is a Google service; Google handles what these send under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>, as
+described on <a href="https://firebase.google.com/support/privacy">Firebase's
+privacy page</a>. We see the results in Firebase as counts, charts and crash
+reports. All of it is tied to random IDs made on your phone, and never to your
+name or your Google account. Google may store and handle it in any country
+where it has data centres, including the United States.</p>
+
+<p><strong>The consent form.</strong> Each time it starts, the game asks
+Google's User Messaging Platform, part of Google's ad library, whether a
+consent form is needed where you are. Google's servers use your IP address to
+tell. Where one is needed, the form shows, and your answer is kept on your
+phone. Google describes how it uses this in
+<a href="https://policies.google.com/technologies/partner-sites">how Google uses
+information from apps that use its services</a>.</p>
+
+<p><strong>No ads and no purchases yet.</strong> The game shows no ads: it never
+asks Google's ad library for one. It sells nothing either. When a later version
+offers videos you can choose to watch for a reward, or something to buy, this
+page will say what they send before that version comes out.</p>
+
+<h2>Your choices</h2>
+<p><strong>In the European Economic Area, the UK and Switzerland,</strong> the
+game asks, with a consent form provided by Google, before Firebase Analytics
+may keep its ID on your phone or read your advertising ID. Until
+you have answered, and if you say no, Analytics runs in Google's consent mode:
+it keeps no ID on your phone and does not use your advertising ID, though it
+may still send the records described above without them. You can change your
+answer at any time from Privacy choices in the game's Settings.</p>
+<p><strong>Elsewhere,</strong> consent mode lets Analytics keep its ID on your
+phone and read your advertising ID. As everywhere, the records are not sent to
+Google for advertising or to personalise ads.</p>
+<p><strong>Everywhere,</strong> you can delete or reset your phone's advertising
+ID in Android's settings, on most phones under Settings → Privacy → Ads or
+Settings → Google → Ads. Once it is deleted, nothing in the game can read
+it.</p>
+<p><strong>In US states with privacy laws, such as California,</strong> we do
+not sell or share the play records and crash reports we receive.</p>
+
+<h2>Your data and your rights</h2>
+<p>The developer named on Strongpoint's Google Play page is responsible for the
+data described here ("we" on this page). You can write to us at
+<a href="mailto:echolessdev@gmail.com">echolessdev@gmail.com</a>.</p>
+<p>Our legal basis is your consent for Analytics' ID and the advertising ID
+where the consent form applies, and our legitimate interest in keeping the game
+working and balanced for crash reports, the request for the game's numbers, and
+the play records Analytics sends without those IDs.</p>
+<p>We keep nothing about you on a server of our own: deleting the game deletes
+everything it stored on your phone. The records in Firebase carry no name,
+email or account, only random IDs made on your phone, so we cannot tell which
+of them are yours. A new install starts with new ones, unless Android restores
+the old ones from a backup.</p>
+<p>Crash reports and the request for the game's numbers are not part of the
+consent form: they are sent from the first time the game opens, whatever you
+answer there.</p>
+<p>Depending on where you live, the law may give you the right to see, correct
+or delete the information held about you, to object to its use or limit it, to
+take back a consent you gave (Privacy choices in the game's Settings), and to
+complain to your data protection authority. Google's
+<a href="https://policies.google.com/privacy">privacy policy</a> explains how to
+see or delete what Google holds about your Google account; the records
+described here are not in it. For anything else, write to us and we will
+explain what can be done.</p>
+
+<h2>How long it is kept, and how it is protected</h2>
+<ul>
+  <li><strong>On your phone:</strong> until you delete the game or clear its
+  data. The save sits in the game's own folder, which Android keeps other apps
+  out of.</li>
+  <li><strong>In your Google backup:</strong> as long as Google keeps it.</li>
+  <li><strong>Play records:</strong> Google Analytics keeps what it holds under
+  an installation's random ID for at most 14 months, then deletes it. Totals that
+  point to no single installation, such as the number of missions won in a day,
+  stay.</li>
+  <li><strong>Crash reports:</strong> Firebase Crashlytics keeps them, and the
+  random ID they carry, for 90 days, then removes them.</li>
+  <li><strong>The random ID used for the game's numbers:</strong> a new one is
+  made when you reinstall the game or clear its data, unless a backup restores
+  the old one. Firebase deletes one that
+  has not been used for 270 days, or sooner if we ask.</li>
+</ul>
+<p>What the game and Google's libraries in it send goes to Google over an
+encrypted connection (HTTPS). Apart from Google, only the game's developer can
+open the records in Firebase, by signing in to a Google account.</p>
+
+<h2>Permissions the game asks for</h2>
+<table>
+  <tr><th>Internet</th><td>Used to ask whether a consent form is needed, to send the play records and crash reports, and to fetch the game's numbers, all described above.</td></tr>
+  <tr><th>View network connections</th><td>Used by Google's libraries to tell whether they can be reached before they try.</td></tr>
+  <tr><th>Advertising ID</th><td>Lets Analytics read the advertising ID described above, unless you have deleted it or consent mode holds it back.</td></tr>
+  <tr><th>Android ad services</th><td>Lets Google's libraries use Android's own privacy-preserving ad features (the Privacy Sandbox) on phones that have them.</td></tr>
+  <tr><th>Install referrer</th><td>Lets the libraries ask Google Play how the game came to be installed, to count installs that came from an advert or a link.</td></tr>
+  <tr><th>Keep the phone awake briefly</th><td>Lets the libraries finish short background tasks, such as sending a crash report.</td></tr>
+  <tr><th>Run a foreground service</th><td>Comes with a part of Google's libraries that finishes work in the background. The game itself starts no such service.</td></tr>
+</table>
+<p>The game asks for no access to your contacts, location, camera, microphone,
+photos, files or accounts. Its short buzzes at big moments use the phone's own
+touch feedback, which needs no permission; you can turn them off in
+Settings.</p>
+
+<h2>Children</h2>
+<p>Strongpoint is not directed at children. If you believe a child is using it,
+write to us.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top changes with it.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy:
+<a href="mailto:echolessdev@gmail.com">echolessdev@gmail.com</a></p>
+
+<footer>Strongpoint — take the hills, hold the line.</footer>
+
+</main>
+</body>
+</html>
