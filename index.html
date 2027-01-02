@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy — Strongpoint</title>
-<meta name="description" content="What Strongpoint keeps on your phone, what its play statistics, crash reports and consent form send, and how to limit it.">
+<meta name="description" content="What Strongpoint keeps on your phone, what its play statistics, crash reports, consent form and cloud save send, and how to limit it.">
 <style>
   /* No webfont and no images: a page about what leaves your phone should not
      fetch anything from a third party to show itself. Colours are the game's
@@ -76,17 +76,19 @@
 </header>
 
 <div class="lede">
-  <p>Strongpoint has no account and no sign-in. Your progress is kept on your
-  phone, and in your phone's own Google backup if you use one. An ad plays only
+  <p>Strongpoint has no account of its own and never needs a sign-in. Your
+  progress is kept on your phone, and in your phone's own Google backup if you
+  use one. If you turn on cloud save, Google Play Games keeps a copy too; that,
+  and only that, signs you in to Google Play Games. An ad plays only
   when you choose to watch one for a reward, and one thing is for sale, the
   Commander Pack, through Google Play. Google's Firebase tells us how the game
   is played and when it crashes, and in Europe a consent form from Google asks
   what you allow. They collect some information from your phone. This page
   says what, and how to limit it.</p>
   <p>Not every version of the game offers ads. What this page says about ads is
-  for versions that do. In any other version the game asks Google for no ad, and
-  it tells Google not to use the game's records for advertising or to choose
-  ads.</p>
+  for versions that do. In any other version the game asks Google for no ad.
+  Cloud save, too, is only in versions that show it in Settings: in any
+  other version the game never contacts Google Play Games.</p>
 </div>
 
 <h2>What the game stores, and where</h2>
@@ -95,7 +97,8 @@ save before it in case the newest cannot be read. If one ever cannot be read, it
 is kept there too, set aside. The save holds:</p>
 <ul>
   <li>your campaign: the missions you have won, with the stars and the most
-  morale left in each, and how many times you have started each mission</li>
+  morale left in each, how many times you have started each mission, and the
+  most waves you have held on each Endless map</li>
   <li>your command points, your Armory ranks, the doctrine you own and which of
   it is new, for the next mission's banner, and the day you last used the free
   doctrine reset</li>
@@ -117,7 +120,14 @@ is kept there too, set aside. The save holds:</p>
   own clock is changed: from the last time the game saved, the phone's date and
   time, how long it had been on, the game's own reading of the time, and how
   many times the phone had been started</li>
+  <li>when you last played a mission or an Endless map</li>
+  <li>whether cloud save is on, and the random numbers of the last copies it
+  made or took over, which tell the game whether it may replace the save in the
+  cloud without asking you</li>
 </ul>
+<p>If you have had to choose between this phone's save and one in the cloud, the
+save you did not choose is kept in the game's folder as well, so that you can
+undo the choice, until you make another choice.</p>
 <p>Google's libraries in the game keep a little of their own there too: the
 random IDs described below, your answer to the consent form, the numbers Remote
 Config last sent, and records waiting to be sent.</p>
@@ -125,9 +135,10 @@ Config last sent, and records waiting to be sent.</p>
 backs up apps to your Google account, Android may include the save in that
 backup, and with it your answer to the consent form and what Google's libraries
 keep, their random IDs among it. Android may copy all of this to a new phone
-when you move to one. Deleting the game does not delete the backup: if you
-install it again, Android may bring these back. You can delete the backup from
-your Google account. Google keeps it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+when you move to one. If cloud save was on, it is on again there, and the game
+signs you in to Google Play Games without asking. Deleting the game does not
+delete the backup: if you install it again, Android may bring these back. You
+can delete the backup from your Google account. Google keeps it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
 <h2>What leaves your phone</h2>
 <p>This is what the game, and Google's libraries inside it, send. We run no
@@ -143,6 +154,9 @@ happens in the game:</p>
   <li>your missions: each start and end, the mission and which attempt it is,
   whether you won, the stars, the morale left, the waves played, the command
   points it paid and how long it took</li>
+  <li>your Endless runs: the end of each, with the theater, the waves you held,
+  the most you have held there, the command points it paid, how long it took,
+  and whether the outpost fell or you left</li>
   <li>in battle: each emplacement built, with the height of its spot, each build
   you take back with Undo, each tier bought, with its path, each emplacement
   sold, each call-in fired, whether you built, took a build back or upgraded
@@ -160,16 +174,14 @@ happens in the game:</p>
 build or the store's; which test group you are in when we compare two versions
 of the game's numbers; and, when we compare the game with and without Daily
 Orders, which group you are in and whether you already had them. Analytics also
-sends a random ID made when the game is installed, your phone's advertising ID
-unless you have deleted it
-or consent mode holds it back (see below), device details such as its model,
-Android version, language and screen size, the game's version, and your IP
+sends a random ID made when the game is installed, unless consent mode holds it
+back (see Your choices, below), device details such as its model, Android
+version, language and screen size, the game's version, and your IP
 address, from which a rough location, such as your country or city, is worked
 out. We use these records to improve the game and to see what its ads and the
-pack earn. In a version that offers ads, Google may also use them for
-advertising, and to choose which ads you see: Your choices, below, says where
-the game asks you first and how to limit it. In a version that offers none, the
-game tells Google not to.</p>
+pack earn. They are not for advertising: through consent mode the game tells
+Google not to use them for ads, and keeps Analytics from reading your phone's
+advertising ID. Versions before 0.9.0 let Analytics read that ID.</p>
 
 <p><strong>Crash reports.</strong> When the game crashes, or something in it
 fails, such as a save that cannot be written or a sound that will not load,
@@ -193,8 +205,7 @@ that go with the play records.</p>
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, as
 described on <a href="https://firebase.google.com/support/privacy">Firebase's
 privacy page</a>. We see the results in Firebase as counts, charts and crash
-reports. All of it is tied to the IDs named above (the random ones and, where it
-is allowed, your advertising ID), and never to your name or your
+reports. All of it is tied to the IDs named above, and never to your name or your
 Google account. Google may store and handle it in any country where it has data
 centres, including the United States.</p>
 
@@ -202,29 +213,44 @@ centres, including the United States.</p>
 Google's User Messaging Platform, part of Google's ad library, whether a
 consent form is needed where you are. Google's servers use your IP address to
 tell. Where one is needed, the form shows, and your answer is kept on your
-phone. Google describes how it uses this in
+phone. In some US states the same library holds the form to opt out with,
+described under Your choices. Google describes how it uses this in
 <a href="https://policies.google.com/technologies/partner-sites">how Google uses
 information from apps that use its services</a>.</p>
+
+<p><strong>Your age range, where a law asks for it.</strong> Some laws, such as
+California's, make app stores tell an app the age range of the person who uses
+it, and make the app ask. Each time it starts, the game asks Google Play whether
+such a law applies to you. Only if Google Play says so does the game ask for
+your age range, such as 16 to 17, or 18 and over. Google Play then gives the
+range it has for your Google account, if it has one, never your date of birth.
+The law makes the game ask; so far nothing in the game goes by the answer, and
+it has no say in the ads. The game
+keeps the range in the phone's memory until it closes, does not store it, and
+sends it to nobody: it is not in the play records, the crash reports or the
+requests for ads.</p>
 
 <p><strong>Ads you choose to watch.</strong> In versions that offer ads, the
 game offers a reward for watching one in a few places, such as more command
 points after a win. No ad ever plays unless you tap its button, and there are no
-banners. The ads come through Google AdMob. While an offer is on your screen, the
-game asks AdMob for an ad so that it is ready if you want it, and Google's ad
-library then sends your IP address, which gives a rough location, your phone's
-advertising ID, an ID that Android gives to one developer's apps on your phone
-(the app set ID), what you do in the game while the library runs,
-such as opening the game and tapping, and with the ad, such as watching it, and
-technical details, such as how quickly the library starts, how much energy it
-uses, and when it hangs or crashes. Google and the ad companies it works with
-use these to choose and show the ad, to measure it and to prevent fraud. Where
-the law or your choice asks for it, they do so without choosing ads by your
-interests. Google explains this in
-<a href="https://policies.google.com/technologies/ads">how Google uses
+banners. The ads come through Google AdMob. When an offer may soon come up, such
+as in the last wave of a mission, the game asks AdMob for an ad. It makes the
+offer only once that ad is there. Google's ad library then sends your IP
+address, which gives a rough location, your phone's advertising ID, an ID that
+Android gives to one developer's apps on your phone (the app set ID), what you do
+in the game while the library runs, such as opening the game and tapping, and
+with the ad, such as watching it, and technical details, such as
+how quickly the library starts, how much energy it uses, and when it hangs or
+crashes. Google and the ad companies it works with use these to choose and show
+the ad, to limit how often you see it, to measure it and to prevent fraud. Each
+time, the game asks for an ad that is not chosen by your interests, whoever you
+are: it can fit the game, or roughly where you are, but not what you
+have done elsewhere. Google explains this
+in <a href="https://policies.google.com/technologies/ads">how Google uses
 information in advertising</a>. An ad can open a web page or another app if you
 tap it; this policy does not cover those.</p>
 <p>The game asks for no ad until Google's check has said that it may, and none
-at all if you own the Commander Pack.</p>
+once Google Play has told it that you own the Commander Pack.</p>
 
 <p><strong>The Commander Pack.</strong> You buy it from Google Play, in Google
 Play's own window. Google takes the payment under the
@@ -239,33 +265,68 @@ city and postcode, and the model of the phone. We can look an order up by its
 number or by your email address, if you write to us about it. We use these
 records for our accounts, for refunds and to answer you.</p>
 
+<p><strong>Cloud save, if you turn it on.</strong> In versions that offer it,
+Cloud save in Settings is off until you turn it on. Turning it on opens Google's
+own sign-in for Google Play Games. From then on the game keeps a copy of your
+save in Saved Games, a part of Google Play Games that belongs to your Google
+account, so that you can go on playing on another phone. The copy holds what the
+save on your phone holds, listed above, except your settings, whether you show
+the Commander Pack's badge, the clock, the note of an ad on the screen and what
+the save notes about cloud save. It carries one random number of its own. Play
+Games lists it for you under the game's icon, with the number of missions and
+stars in it. The game sends it after a battle
+and when you leave the game, and reads it when you open the game or come back to
+it, which also signs you in to Google Play Games again without asking.</p>
+<p>From when you turn cloud save on until you close the game after turning it
+off, Google's Play Games library knows which Google Play Games account is signed
+in, and sends Google records of its own about how the library is used and how
+well it works. Google Play Games keeps a player name and a picture for your
+account, which its library handles when you sign in or set up that profile. The
+game does not read your Play Games
+name, your picture, your email address or your friends, and we receive none of
+these from it. The copy is not used for advertising. Google keeps it under the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
 <h2>Your choices</h2>
+<p><strong>Cloud save is up to you.</strong> The whole game can be played
+without it. You can turn it off in Settings at any time: the game then sends
+and reads nothing more there, and the copy already made stays until you delete
+it. To delete it, first turn Cloud save off on every phone that has it on, or
+the next of them to open the game puts a copy back. Then delete the game's data
+in your Google Play Games profile, where Google lets you delete the data of a
+single game.</p>
 <p><strong>Every ad is up to you.</strong> The whole game can be played without
 watching one.</p>
 <p><strong>In the European Economic Area, the UK and Switzerland,</strong> the
 game asks, with a consent form provided by Google, before Firebase Analytics
-may keep its ID on your phone or read your advertising ID, and before you can
-be shown ads chosen by your interests. Until you have answered, the game asks
-for no ad. If you say no, ads you choose to watch may still be shown, but not
-chosen by your interests. Until
+may keep its ID on your phone, and before Google's ad library may keep or read
+IDs there. The form is Google's own and also asks about ads chosen by your
+interests: the game asks for none of those, whatever you answer. Until you have
+answered, the game asks for no ad. If you say no, ads you choose to watch may
+still be shown. Until
 you have answered, and if you say no, Analytics runs in Google's consent mode:
-it keeps no ID on your phone and does not use your advertising ID, though it
-may still send the records described above without them. You can change your
+it keeps no ID on your phone, though it
+may still send the records described above without one. You can change your
 answer at any time from Privacy choices in the game's Settings.</p>
 <p><strong>Elsewhere,</strong> consent mode lets Analytics keep its ID on your
-phone and read your advertising ID. In a version that offers ads, it also lets
-Google use the records and the ID for advertising, ads chosen by your interests
-included; in a version that offers none, it does not. Deleting your advertising
-ID, as described next, limits this.</p>
+phone.</p>
+<p><strong>No ad is chosen by your interests,</strong> wherever you are and
+however old you are. And everywhere the game tells Google not to use your play
+records for advertising.</p>
 <p><strong>Everywhere,</strong> you can delete or reset your phone's advertising
 ID in Android's settings, on most phones under Settings → Privacy → Ads or
 Settings → Google → Ads. Once it is deleted, nothing in the game can read
 it.</p>
 <p><strong>In US states with privacy laws, such as California,</strong> we sell
-no information about you for money. Letting Google and its ad partners use your
-advertising ID to choose ads by your interests can count as "selling" or
-"sharing" under some of these laws. You can opt out: delete your advertising
-ID as described above, or choose not to watch ads.</p>
+no information about you for money. What Google's ad library sends when you can
+choose an ad, described above, can count as "selling" or
+"sharing" under some of these laws. To opt out, open Privacy choices in the
+game's Settings. The button is there, in versions that offer ads, when Google's
+check finds that you are in such a state, and you can change your answer there at
+any time. Once you have opted out, Google's ad library tells Google and
+its ad partners so with each ad the game asks for. Ads you choose to watch may
+still be shown. You can also delete your advertising ID as described above, or choose not
+to watch ads.</p>
 
 <h2>Your data and your rights</h2>
 <p>Smoke Bomb Studio, the developer named on Strongpoint's Google Play page, is
@@ -274,16 +335,18 @@ at <a href="mailto:echolessdev@gmail.com">echolessdev@gmail.com</a>.</p>
 <p>No law obliges you to give us this data, and every mission can be played
 without a connection. Records made while the phone is offline may be sent when
 it is next online.</p>
-<p>Our legal basis is your consent for Analytics' ID, the advertising ID and ads
-chosen by your interests, where the consent form applies; our contract with you
+<p>Our legal basis is your consent for cloud save, which you give by turning it on
+and take back by turning it off, and for Analytics' ID and the advertising ID,
+where the consent form applies; our contract with you
 for giving you the Commander Pack you bought; and our legitimate interest in
 keeping the game working and balanced for crash reports, the request for the
 game's numbers, and the play records Analytics sends without those IDs, and in
 paying for the game with ads you choose to watch.</p>
 <p>We keep nothing about you on a server of our own: deleting the game deletes
-everything it stored on your phone. The records in Firebase carry no name,
-email or account, only IDs: random ones made on your phone and, where it is
-allowed, your advertising ID. So we cannot tell which of them are
+everything it stored on your phone, but not a copy that cloud save made, which
+you can delete as described above. The records in Firebase carry no name,
+email or account, only IDs: random ones made on your phone and, from versions
+before 0.9.0, your advertising ID. So we cannot tell which of them are
 yours. Google Play's order records are apart from them.</p>
 <p>A new install starts with new random IDs, unless Android restores the old ones
 from a backup. The app set ID may stay the same while you have another of our
@@ -297,8 +360,10 @@ or delete the information held about you, to object to its use or limit it, to
 take back a consent you gave (Privacy choices in the game's Settings), and to
 complain to your data protection authority. Google's
 <a href="https://policies.google.com/privacy">privacy policy</a> explains how to
-see or delete what Google holds about your Google account; the records
-described here are not in it. For anything else, write to us and we will
+see or delete what Google holds about your Google account. Of what this page
+describes, that account holds the copy cloud save made and what else Google Play
+Games keeps for you, your phone's backup and your purchase; the records in
+Firebase are not in it. For anything else, write to us and we will
 explain what can be done.</p>
 
 <h2>How long it is kept, and how it is protected</h2>
@@ -307,6 +372,8 @@ explain what can be done.</p>
   data. The save sits in the game's own folder, which Android keeps other apps
   out of.</li>
   <li><strong>In your Google backup:</strong> as long as Google keeps it.</li>
+  <li><strong>In Google Play Games, if you turned on cloud save:</strong> one
+  copy, which each new one replaces, until you delete it.</li>
   <li><strong>Play records:</strong> Google Analytics keeps what it holds under
   an installation's random ID until 14 months after the game was last played
   there, and the single events for 2 months, then deletes them. Totals that
@@ -327,9 +394,9 @@ open the records in Firebase, by signing in to a Google account.</p>
 
 <h2>Permissions the game asks for</h2>
 <table>
-  <tr><th>Internet</th><td>Used to ask whether a consent form is needed, to load an ad you can choose to watch in versions that offer them, to send the play records and crash reports, and to fetch the game's numbers, all described above.</td></tr>
-  <tr><th>View network connections</th><td>Used by Google's libraries to tell whether they can be reached before they try.</td></tr>
-  <tr><th>Advertising ID</th><td>Lets Analytics and Google's ad library read the advertising ID described above, unless you have deleted it or consent mode holds it back.</td></tr>
+  <tr><th>Internet</th><td>Used to ask whether a consent form is needed, to load an ad you can choose to watch in versions that offer them, to send the play records and crash reports, to fetch the game's numbers, and to keep a copy of your save if you turn on cloud save, all described above.</td></tr>
+  <tr><th>View network connections</th><td>Used by the game and Google's libraries to tell whether there is a connection before they try.</td></tr>
+  <tr><th>Advertising ID</th><td>Lets Google's ad library read the advertising ID described above, unless you have deleted it or your answer to the consent form holds it back.</td></tr>
   <tr><th>Android ad services</th><td>Lets Google's libraries use Android's own privacy-preserving ad features (the Privacy Sandbox) on phones that have them.</td></tr>
   <tr><th>Install referrer</th><td>Lets the libraries ask Google Play how the game came to be installed, to count installs that came from an advert or a link.</td></tr>
   <tr><th>Google Play billing</th><td>Lets the game show what the Commander Pack costs, open Google Play's window to buy it, and ask whether you own it.</td></tr>
